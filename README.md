@@ -1,15 +1,21 @@
-- 👋 Hi, I’m Stephen (@burkalopolis)
-- 🧑‍💻 My day to day involves conducting analysis for research studies around various CA Water Resource legislature.
-- 🏠 When I am not working, teaching yoga, or working to improve my home
-- 👀 I’m exploring how we can better address shortfalls in community health and wellness. 
-- 🌱 My company, Campus Mind, uses a SaaS solution to address mental health through wellbeing initiatives with college-aged adults
-- 🎓 On college campuses, we coordinate local outreach streamlining resources and services to meet student needs
-- 👪Including the digital connection between student and parent through the application
-- 💞️ We’re looking to collaborate on entrepreneurship and full stack software development from React.js web application to mobile application scale. 
-- 📫 You can learn more about this venture at https://www.campusmind.org/ or you can reach me stephen@campusmind.org  
-- Nice to e-meet you! Have a wonderful day
+## Stephen Burke
 
-<!---
-burkalopolis/burkalopolis is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Founder and CEO of **Campus Mind**. I build tools that help faculty support the whole student, across eight parts of college life. Based in Sacramento, CA.
+
+### What I'm building
+
+- **Campus Mind class check-in** · Students check in privately on eight parts of life. Faculty see anonymous class totals once 5 students respond, and use them to start a conversation in class. [campusmind.io](https://campusmind.io)
+- **Rate My Campus Wellbeing** · Student feedback on wellbeing resources at UC and CSU campuses.
+- By day, I analyze data for research on California water policy.
+
+### How I build
+
+HTML, CSS and JavaScript · Supabase (Postgres, row-level security, Edge Functions) · Replit · Resend · Power BI
+
+### Also
+
+Completed NSF I-Corps (UC Davis) · Volunteer with 1 Million Cups Sacramento · Yoga teacher
+
+### Get in touch
+
+[campusmind.org](https://www.campusmind.org) · stephen@campusmind.io · [LinkedIn](https://www.linkedin.com/in/stephengburke)
